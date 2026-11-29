@@ -2,6 +2,9 @@
 __pycache__/
 *.py[cod]
 artifacts/*.joblib
+artifacts/*.pt
+results/
+data/advanced/
 data/real/*
 data/synthetic/*
 data/evaluation/*

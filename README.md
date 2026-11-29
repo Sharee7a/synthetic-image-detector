@@ -64,3 +64,9 @@ For a meaningful check, use sources and image generators that do not appear in t
 - `DATASET_ATTRIBUTION.md` — source details and citations
 
 The model can learn quirks of a dataset, such as compression, image size, camera processing, or a specific generator’s output. Resizing or editing an image can change its score. Treat this as an experiment, not proof.
+
+## Advanced track
+
+The advanced workflow compares a pretrained ViT with a model that combines spatial features and Fourier-frequency features. It keeps training, validation, and test sources separate, calibrates scores on validation data, and measures robustness to compression, resizing, and blur.
+
+The CIFAKE starter sample is too small and has only one generator, so you’ll need a larger dataset organized by source and generator. The setup, split checks, and commands are in [advanced/README.md](advanced/README.md). The advanced checkpoints and datasets stay local and are ignored by Git.
