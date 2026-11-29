@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+artifacts/*.joblib
+data/real/*
+data/synthetic/*
+data/evaluation/*
+!data/real/.gitkeep
+!data/synthetic/.gitkeep
+!data/evaluation/.gitkeep
